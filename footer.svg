@@ -1,70 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" role="img" aria-label="End of transmission">
-<title>End of transmission</title>
-<style>
-.mono{font-family:'JetBrains Mono','Cascadia Code',Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono',monospace} .sans{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
-@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
-@keyframes pulse{0%{opacity:1}50%{opacity:.25}100%{opacity:1}}
-@keyframes ring{0%{r:4;opacity:.9}100%{r:14;opacity:0}}
-@keyframes twinkle{0%,100%{opacity:.15}50%{opacity:1}}
-@keyframes rise{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
-.blink{animation:blink 1s steps(1) infinite}
-.pulse{animation:pulse 1.6s ease-in-out infinite}
-.tw{animation:twinkle 3s ease-in-out infinite}
-.bar{transform-box:fill-box;transform-origin:bottom;animation:rise 2.4s ease-in-out infinite}
-</style>
-<rect x="0.5" y="0.5" width="999" height="149" rx="16" fill="#040405" stroke="#2a1d17"/>
-<clipPath id="fc"><rect width="1000" height="150" rx="16"/></clipPath><g clip-path="url(#fc)">
-<circle cx="238.0" cy="81.6" r="1" fill="#f5f3f0" opacity="0.56"/>
-<circle cx="580.9" cy="90.8" r="1" fill="#f5f3f0" opacity="0.90" class="tw" style="animation-delay:0.7s"/>
-<circle cx="470.3" cy="125.5" r="1" fill="#f5f3f0" opacity="0.81"/>
-<circle cx="231.9" cy="22.7" r="1.3" fill="#f5f3f0" opacity="0.26"/>
-<circle cx="777.2" cy="23.9" r="1.3" fill="#f5f3f0" opacity="0.79" class="tw" style="animation-delay:2.3s"/>
-<circle cx="269.4" cy="89.2" r="1" fill="#f5f3f0" opacity="0.85"/>
-<circle cx="395.0" cy="120.1" r="1" fill="#f5f3f0" opacity="0.34"/>
-<circle cx="365.5" cy="5.4" r="1" fill="#f5f3f0" opacity="0.53" class="tw" style="animation-delay:2.9s"/>
-<circle cx="626.6" cy="45.2" r="1.3" fill="#f5f3f0" opacity="0.62"/>
-<circle cx="534.1" cy="61.1" r="0.8" fill="#f5f3f0" opacity="0.69"/>
-<circle cx="928.9" cy="128.5" r="1.3" fill="#f5f3f0" opacity="0.36"/>
-<circle cx="860.6" cy="144.7" r="1.3" fill="#f5f3f0" opacity="0.71"/>
-<circle cx="211.1" cy="124.7" r="1.3" fill="#f5f3f0" opacity="0.56" class="tw" style="animation-delay:0.4s"/>
-<circle cx="638.8" cy="72.5" r="1" fill="#f5f3f0" opacity="0.52"/>
-<circle cx="150.8" cy="44.1" r="1" fill="#f5f3f0" opacity="0.28"/>
-<circle cx="614.5" cy="6.7" r="1.7" fill="#f5f3f0" opacity="0.61"/>
-<circle cx="921.9" cy="41.9" r="0.8" fill="#f5f3f0" opacity="0.45"/>
-<circle cx="77.0" cy="90.0" r="0.6" fill="#f5f3f0" opacity="0.88"/>
-<circle cx="291.6" cy="39.5" r="1.7" fill="#f5f3f0" opacity="0.45" class="tw" style="animation-delay:2.6s"/>
-<circle cx="958.7" cy="134.5" r="1" fill="#f5f3f0" opacity="0.82"/>
-<circle cx="386.2" cy="130.0" r="1.7" fill="#f5f3f0" opacity="0.65"/>
-<circle cx="940.6" cy="76.1" r="1" fill="#f5f3f0" opacity="0.72"/>
-<circle cx="936.4" cy="65.6" r="1" fill="#f5f3f0" opacity="0.61"/>
-<circle cx="11.5" cy="62.3" r="1.3" fill="#f5f3f0" opacity="0.63" class="tw" style="animation-delay:1.1s"/>
-<circle cx="133.3" cy="95.0" r="1" fill="#f5f3f0" opacity="0.69"/>
-<circle cx="352.6" cy="106.0" r="1.7" fill="#f5f3f0" opacity="0.63"/>
-<circle cx="954.8" cy="3.2" r="1" fill="#f5f3f0" opacity="0.64" class="tw" style="animation-delay:1.4s"/>
-<circle cx="320.0" cy="54.6" r="1" fill="#f5f3f0" opacity="0.80"/>
-<circle cx="264.1" cy="118.1" r="0.6" fill="#f5f3f0" opacity="0.27"/>
-<circle cx="569.3" cy="110.3" r="1" fill="#f5f3f0" opacity="0.67"/>
-<circle cx="269.4" cy="49.2" r="1.7" fill="#f5f3f0" opacity="0.70"/>
-<circle cx="101.8" cy="48.3" r="1" fill="#f5f3f0" opacity="0.40"/>
-<circle cx="809.8" cy="144.1" r="0.6" fill="#f5f3f0" opacity="0.83" class="tw" style="animation-delay:2.0s"/>
-<circle cx="451.1" cy="33.8" r="0.6" fill="#f5f3f0" opacity="0.45" class="tw" style="animation-delay:2.9s"/>
-<circle cx="836.2" cy="86.2" r="1" fill="#f5f3f0" opacity="0.31" class="tw" style="animation-delay:2.5s"/>
-<circle cx="619.3" cy="88.4" r="1" fill="#f5f3f0" opacity="0.43" class="tw" style="animation-delay:2.4s"/>
-<circle cx="346.4" cy="62.5" r="1" fill="#f5f3f0" opacity="0.27"/>
-<circle cx="413.3" cy="29.9" r="1" fill="#f5f3f0" opacity="0.82"/>
-<circle cx="986.9" cy="65.2" r="1.7" fill="#f5f3f0" opacity="0.79" class="tw" style="animation-delay:2.2s"/>
-<circle cx="663.0" cy="77.9" r="1" fill="#f5f3f0" opacity="0.83"/>
-<circle cx="861.5" cy="128.7" r="1" fill="#f5f3f0" opacity="0.27" class="tw" style="animation-delay:0.7s"/>
-<circle cx="803.0" cy="76.8" r="0.8" fill="#f5f3f0" opacity="0.83"/>
-<circle cx="577.0" cy="2.0" r="1.7" fill="#f5f3f0" opacity="0.41" class="tw" style="animation-delay:1.5s"/>
-<circle cx="19.8" cy="80.5" r="0.6" fill="#f5f3f0" opacity="0.65"/>
-<circle cx="341.4" cy="37.9" r="1.3" fill="#f5f3f0" opacity="0.76"/>
-<circle cx="351.8" cy="29.6" r="1.3" fill="#f5f3f0" opacity="0.33"/>
-<circle cx="239.5" cy="41.1" r="0.8" fill="#f5f3f0" opacity="0.25"/>
-<circle cx="628.6" cy="129.4" r="0.6" fill="#f5f3f0" opacity="0.41"/>
-<circle cx="618.1" cy="78.0" r="0.6" fill="#f5f3f0" opacity="0.75"/>
-<circle cx="1.8" cy="8.2" r="0.8" fill="#f5f3f0" opacity="0.56" class="tw" style="animation-delay:0.1s"/>
-<polyline points="0,75.0 10,75.4 20,75.8 30,76.3 40,76.7 50,77.1 60,77.4 70,77.5 80,77.4 90,77.1 100,76.6 110,75.8 120,74.9 130,73.9 140,72.8 150,71.7 160,70.8 170,70.0 180,69.5 190,69.4 200,69.8 210,70.6 220,71.8 230,73.4 240,75.2 250,77.3 260,79.4 270,81.3 280,82.9 290,84.1 300,84.7 310,84.6 320,83.8 330,82.2 340,80.1 350,77.4 360,74.4 370,71.3 380,68.3 390,65.7 400,63.6 410,62.3 420,61.8 430,62.3 440,63.7 450,65.9 460,68.9 470,72.3 480,75.9 490,79.5 500,82.8 510,85.6 520,87.5 530,88.6 540,88.8 550,87.9 560,86.2 570,83.7 580,80.7 590,77.3 600,74.0 610,70.8 620,68.0 630,65.8 640,64.4 650,63.8 660,64.0 670,64.9 680,66.5 690,68.6 700,71.0 710,73.5 720,75.9 730,78.0 740,79.8 750,81.1 760,81.9 770,82.1 780,81.8 790,81.0 800,79.9 810,78.6 820,77.2 830,75.8 840,74.4 850,73.3 860,72.5 870,71.9 880,71.6 890,71.6 900,71.8 910,72.2 920,72.8 930,73.4 940,74.1 950,74.7 960,75.3 970,75.7 980,76.0 990,76.2 1000,76.3" fill="none" stroke="#ff5a1f" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="1100" stroke-dashoffset="1100"><animate attributeName="stroke-dashoffset" values="1100;0;-1100" dur="6s" repeatCount="indefinite"/></polyline></g>
-<text x="500" y="62" text-anchor="middle" class="mono" font-size="13" fill="#f5f3f0" letter-spacing="6">END OF TRANSMISSION</text>
-<text x="500" y="100" text-anchor="middle" class="mono" font-size="11" fill="#8d8f96" letter-spacing="2">LAHORE → EARTH  ·  DESIGNED AND BUILT IN-HOUSE  ·  © 2026 ABDULLAH BIN OMAR</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="96" viewBox="0 0 1000 96" role="img" aria-label="FalcaX, Superintelligence for business. falcax.com">
+<title>FalcaX, Superintelligence for business. falcax.com</title>
+<style>.s{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}.m{font-family:'Cascadia Code',Consolas,'SFMono-Regular',Menlo,monospace}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}.p{animation:pulse 2s ease-in-out infinite}
+@keyframes sweep{0%{transform:translateX(-300px)}100%{transform:translateX(1300px)}}.sw{animation:sweep 7s linear infinite}</style>
+<defs><clipPath id="c"><rect width="1000" height="96" rx="16"/></clipPath>
+<radialGradient id="g" cx="85%" cy="0%" r="70%"><stop offset="0" stop-color="#1582fb" stop-opacity=".28"/><stop offset="1" stop-color="#1582fb" stop-opacity="0"/></radialGradient>
+<linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#1582fb" stop-opacity="0"/><stop offset=".5" stop-color="#5ab0ff"/><stop offset="1" stop-color="#1582fb" stop-opacity="0"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern></defs>
+<g clip-path="url(#c)"><rect width="1000" height="96" fill="#05070b"/><rect width="1000" height="96" fill="url(#grid)"/><rect width="1000" height="96" fill="url(#g)"/>
+<image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNTE1IDE1MzAiPjxwYXRoIGZpbGw9IiMxNTgyRkIiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTExOC41IDI5NC4wIDExOC41IDI5Ni4wIDE3My41IDM5NC41IDIyMC41IDQ4MS41IDIyNC4wIDQ4NS41IDQ2OS4wIDYyOS4wIDYwNy41IDcxMS41IDYxNC41IDcxNS4wIDY0Mi41IDczMi4wIDY2OS4wIDc0Ny4wIDY3OS4wIDc1My41IDY5Ni4wIDc2My4wIDY5OC41IDc2NS41IDY5OC4wIDc2OC4wIDY3My41IDc5My41IDY2My4wIDgwNS41IDY1OS41IDgwOC41IDY1Ny41IDgwOC41IDYyNS41IDc5MC41IDYwNC4wIDc3Ny41IDU4OC4wIDc2OS4wIDUzOC41IDczOS41IDUxOC4wIDcyOC41IDQ1NC41IDY5MS41IDQ0NC41IDY4Ni41IDQyNS41IDY3NS4wIDQwOC4wIDY2NS41IDM5MS4wIDY1NS4wIDM1MC41IDYzMi41IDMwMC4wIDYwMy4wIDI5Ny41IDYwMi4wIDI5Ni41IDYwMi41IDI5Ny4wIDYwNS4wIDMxOS41IDY0Ny4wIDMzMy4wIDY3NC4wIDMzOS41IDY4NS41IDM0MC4wIDY4Ny41IDM0Ni4wIDY5OC4wIDM0Ny4wIDcwMS4wIDM1OS4wIDcyMy4wIDM4MS4wIDc2Ny4wIDM4NS4wIDc3My4wIDQ1Mi4wIDgxMi41IDU0MC41IDg2Ni4wIDU1Ny41IDg3NS41IDU3Ny41IDg4OC4wIDU4Ni4wIDg5Mi41IDY3MS4wIDk0NC4wIDY3Mi41IDk0NC41IDY3NC41IDk0NC4wIDgxNC41IDc3OS41IDgxNS4wIDc3Ny41IDgxMS41IDc3Mi41IDc5OS41IDc1OS41IDY4OS4wIDYzMi4wIDU5MS41IDU3My4wIDU3OS41IDU2Ni41IDUxMy41IDUyNi41IDQ1OC41IDQ5NC41IDQzNy4wIDQ4MS4wIDQwMi4wIDQ2MS4wIDM2MS4wIDQzNi4wIDM0NS41IDQyNy41IDMxOS41IDQxMS41IDMwMi41IDQwMi4wIDI5OC41IDM5OS4wIDI2Ni4wIDM4MC41IDI0Mi4wIDM2NS41IDIwOS41IDM0Ny4wIDE2Ny41IDMyMS41IDE1MS4wIDMxMi41IDEyNC4wIDI5Ni4wIDEyMC4wIDI5NC4wWk00MS41IDQxLjUgNDIuMCA0NC41IDQ4LjUgNTcuMCA3Mi4wIDk4LjUgNzYuNSAxMDguMCAxMDMuNSAxNTYuNSAxNDMuNSAyMzEuNSAxNDYuNSAyMzUuMCAyNDAuNSAyOTAuNSAzNTIuNSAzNTguMCAzODUuNSAzNzcuMCA0MDcuMCAzOTAuNSA0NDYuMCA0MTMuMCA0NzQuMCA0MzAuNSA1OTYuMCA1MDIuNSA3OTkuMCA2MjQuNSA4MDcuMCA2MzIuNSA4NzQuMCA3MDkuMCA4NzUuNSA3MDkuMCA5MjIuNSA2NTQuMCA5NDkuNSA2MjEuMCA5NTcuMCA2MTMuMCA5NjcuMCA2MDguNSA5OTAuMCA2MDAuMCAxMDMxLjUgNTgyLjUgMTAzOS4wIDU4MC4wIDEwNDUuMCA1NzcuMCAxMDczLjAgNTY2LjUgMTA5MS4wIDU1OC41IDExMTYuNSA1NDguNSAxMTIwLjAgNTQ2LjUgMTEyNC41IDU0NS4wIDExMjYuNSA1NDYuMCAxMTI1LjUgNTQ4LjUgMTA5OS4wIDU3OS4wIDEwNjAuNSA2MjUuNSA5ODguNSA3MDkuNSA5NjQuNSA3MzguNSA5NDIuNSA3NjMuNSA5MzQuMCA3NzQuNSA5MzUuMCA3NzcuNSAxMDc3LjUgOTQxLjAgMTA4MC4wIDk0NC41IDEwNzkuMCA5NDYuNSAxMDc3LjUgOTQ3LjAgOTY2LjUgOTQ3LjAgOTY0LjAgOTQ2LjUgOTU3LjAgOTM5LjUgODc2LjAgODQ1LjAgODczLjUgODQ1LjAgNzg4LjUgOTQ1LjAgNzY4LjAgOTY3LjUgNjQ4LjAgMTA2NC4wIDYxNi41IDEwODguNSA1MTYuMCAxMTcwLjAgNDY0LjAgMTIxMS4wIDM3Ny4wIDEyODIuMCAzMjYuNSAxMzIyLjUgMzE1LjAgMTMzMS4wIDE5OC41IDE0MjUuNSAxNzEuNSAxNDQ2LjUgMTMzLjUgMTQ3Ny41IDEyMi4wIDE0ODYuMCAxMTkuNSAxNDg4LjUgMTE5LjUgMTQ4OS41IDEyMS41IDE0OTAuMCAxMjQuNSAxNDg5LjAgMTM1LjAgMTQ4OC4wIDE1MS4wIDE0ODUuMCAxNzYuNSAxNDgyLjAgMTc5LjAgMTQ4MS4wIDE5MC4wIDE0ODAuMCAyMDYuNSAxNDc3LjAgMjE3LjAgMTQ3Ni4wIDIyMy4wIDE0NzQuNSAyMzAuNSAxNDc0LjAgMjM2LjUgMTQ3Mi41IDI1OC4wIDE0NzAuMCAyNjAuNSAxNDY5LjAgMjcyLjAgMTQ2OC4wIDI3NS4wIDE0NjcuMCAyODUuNSAxNDY2LjAgMjkxLjUgMTQ2NC41IDI5OS41IDE0NjQuMCAzMDUuNSAxNDYyLjUgMzEyLjUgMTQ2Mi4wIDMxNS41IDE0NjEuMCAzMjIuNSAxNDYwLjUgMzM2LjUgMTQ1OC4wIDU0OC4wIDEyNzIuMCA1ODAuNSAxMjQyLjUgNjI1LjAgMTIwNC4wIDY1NS41IDExNzYuNSA2NzMuNSAxMTYxLjAgNjc2LjUgMTE2MC4wIDY3Ny4wIDExNjAuNSA2NzYuNSAxMTYyLjAgNjcwLjAgMTE3MS41IDU3MS41IDEzMDIuNSA1NTQuMCAxMzI3LjAgNTI1LjAgMTM2NS4wIDUxNi41IDEzNzcuNSA0OTIuNSAxNDA4LjUgNDc0LjUgMTQzMy4wIDQ3Mi4wIDE0MzguMCA0NzQuNSAxNDM4LjUgNDgyLjUgMTQzNi41IDQ4Ni4wIDE0MzYuNSA0OTQuNSAxNDM0LjUgNTAwLjUgMTQzNC4wIDUwMy4wIDE0MzMuMCA1MDkuMCAxNDMyLjUgNTEzLjUgMTQzMS4wIDUzMi4wIDE0MjguMCA1MzYuNSAxNDI2LjUgNTQyLjUgMTQyNi4wIDU0NS4wIDE0MjUuMCA1NTMuMCAxNDI0LjAgNTU3LjUgMTQyMi41IDU2My41IDE0MjIuMCA1NjkuMCAxNDIwLjUgNTc1LjUgMTQyMC4wIDU4MC41IDE0MTguNSA1ODMuNSAxNDE4LjUgNTk5LjAgMTQxNS4wIDYwNS4wIDE0MTQuNSA2MDkuNSAxNDEzLjAgNjE1LjAgMTQxMi41IDYyMi41IDE0MTAuNSA2MzYuMCAxNDA4LjUgNjQxLjAgMTQwNy4wIDY2MC4wIDE0MDQuMCA2NjguMCAxNDAyLjAgNjcwLjAgMTM5OS4wIDY3Ny4wIDEzODIuMCA2ODYuMCAxMzYzLjAgNzA5LjUgMTMwOC4wIDcxMy4wIDEzMDEuNSA3MjQuMCAxMjc1LjAgNzI5LjUgMTI2NC4wIDczNC4wIDEyNTIuNSA3NDUuMCAxMjI5LjAgNzQ2LjAgMTIyNS41IDc0OC41IDEyMjEuMCA3NzMuMCAxMTY0LjUgNzgxLjAgMTE0OC4wIDc5Mi4wIDExMjMuMCA3OTMuNSAxMTIxLjUgNzk1LjAgMTEyMS41IDc5Ny4wIDExMjMuNSA4OTIuNSAxMjcwLjUgOTAxLjAgMTI4Mi41IDkwOS4wIDEyODYuMCA5MzMuNSAxMjk0LjUgOTgyLjUgMTMxMy4wIDk4NS4wIDEzMTQuNSAxMDIzLjUgMTMyOC41IDEwNDYuNSAxMzM4LjAgMTA2Ni4wIDEzNDUuMCAxMDY4LjUgMTM0Ny4wIDEwNjkuMCAxMzQ4LjUgMTA1Mi41IDEzODcuNSAxMDUyLjAgMTM5MC4wIDEwNTAuMCAxMzkzLjUgMTA0Ny41IDE0MDMuMCAxMDQ3LjUgMTQxOS41IDEwNDguMCAxNDIwLjAgMTA0OC41IDE0MzIuMCAxMDUyLjAgMTQ1My4wIDEwNTIuMCAxNDU3LjAgMTA1NC41IDE0NjguMCAxMDU2LjUgMTQ2Ni41IDEwNjMuMCAxNDUzLjAgMTA3NS4wIDE0MzIuNSAxMDg1LjAgMTQyMy4wIDExNDQuMCAxMzc1LjAgMTE1NC41IDEzNzYuNSAxMTU4LjUgMTM3OC4wIDExNzIuNSAxMzgwLjUgMTE4NS4wIDEzODQuMCAxMjEyLjAgMTM4OS4wIDEyMTkuMCAxMzkxLjAgMTIyNS41IDEzOTUuMCAxMjM4LjUgMTQwNi41IDEyNDkuNSAxNDE3LjUgMTI1MS4wIDE0MTguMCAxMjUxLjUgMTQxNC41IDEyNDIuNSAxMzc3LjUgMTIzNi41IDEzNTkuMCAxMjMzLjUgMTM1Mi41IDEyMzIuMCAxMzUxLjAgMTIyNC4wIDEzNDcuNSAxMTg2LjUgMTMzNC41IDExNTIuNSAxMzIxLjUgMTE0Mi41IDEzMTguNSAxMTM0LjAgMTMxNS4wIDExMzIuNSAxMzE1LjAgMTA5MS4wIDEyOTkuNSAxMDcwLjUgMTI5Mi41IDEwNjkuMCAxMjkxLjAgMTAyNS41IDExOTAuMCAxMDI1LjAgMTE4Ny41IDEwMjEuNSAxMTgwLjUgMTAyMS4wIDExNzguMCAxMDE0LjAgMTE2Mi41IDEwMDIuMCAxMTMyLjUgMTAwNC41IDExMjkuNSAxMDUyLjAgMTEwMC41IDExNTEuMCAxMDM4LjAgMTE2Ni41IDEwMjkuMCAxMTcxLjUgMTAyOS4wIDExNzUuNSAxMDMwLjUgMTE4Ni41IDEwMzIuNSAxMTkyLjUgMTAzNC41IDEyMDMuNSAxMDM2LjUgMTIyNC4wIDEwNDIuMCAxMjI4LjUgMTA0Mi41IDEyMzQuNSAxMDQ0LjUgMTI3MC41IDEwNTIuNSAxMzA5LjAgMTA2Mi41IDEzMjAuMCAxMDY0LjUgMTMyMi4wIDEwNjUuNSAxMzI4LjAgMTA2Ni41IDEzNDguNSAxMDcyLjAgMTM2NS41IDEwNzguNSAxMzgzLjUgMTA4OS4wIDEzOTMuNSAxMDk3LjAgMTQwMC4wIDExMDQuMCAxNDA1LjUgMTExMi4wIDE0MTAuMCAxMTIxLjUgMTQxMi4wIDExMjguMCAxNDEzLjUgMTEzOS4wIDE0MTQuNSAxMTQxLjUgMTQxNi4wIDExNDEuNSAxNDIxLjUgMTEzNC41IDE0MzIuNSAxMTE3LjAgMTQzOS4wIDExMDMuMCAxNDQzLjUgMTA4Ny4wIDE0NDQuNSAxMDc4LjUgMTQ0NC41IDEwNjguNSAxNDQzLjAgMTA1OC4wIDE0MzkuNSAxMDQ3LjUgMTQzMy41IDEwMzYuNSAxNDI1LjUgMTAyNi4wIDE0MTIuMCAxMDEwLjUgMTQwNS4wIDEwMDAuNSAxNDA0LjAgOTc4LjAgMTQwMy4wIDk3MC41IDEzOTkuMCA5NTMuNSAxMzk4LjAgOTUyLjAgMTM5NS41IDk0My4wIDEzODcuMCA5MjUuNSAxMzc4LjUgOTEyLjAgMTM3Mi41IDkwNC41IDEzNjAuNSA4OTMuMCAxMzQ2LjUgODgzLjUgMTIwOS41IDgxMy41IDEyMDcuNSA4MTMuMCAxMDg0LjUgNzUwLjUgMTA4MS4wIDc0Ny41IDEwODEuMCA3NDYuNSAxMDgzLjAgNzQzLjAgMTExMC4wIDcxMi4wIDExNTYuMCA2NTcuMCAxMjU5LjAgNTM2LjAgMTI3NS41IDUxNy41IDE0MDkuNSAzNTkuMCAxNDcyLjAgMjg2LjAgMTQ3My41IDI4My4wIDE0NzAuMCAyODMuNSAxNDI3LjAgMzA1LjAgMTMyOC41IDM1MS41IDEyOTguMCAzNjcuMCAxMjU4LjUgMzg1LjUgMTIxMy41IDQwOC4wIDExOTIuNSA0MTcuNSAxMTUzLjUgNDM3LjAgMTA4Ni4wIDQ2OS4wIDEwMTIuNSA1MDUuMCAxMDA5LjUgNTA4LjUgMTAwMC4wIDUyMy41IDk3Mi41IDU2My4wIDkzNy41IDYxNS41IDkyOS4wIDYyNy41IDkyNi4wIDYyOS4wIDkyMi41IDYyNS41IDkxNC41IDYxNS4wIDg5OC4wIDU5MS41IDg2NC41IDU0Ni41IDg1MS41IDUyNy41IDg0Ny41IDUyMy41IDgxMi41IDUwMy4wIDc3MS4wIDQ3Ny41IDczNS41IDQ1Ny4wIDcyOS4wIDQ1Mi41IDY2OS4wIDQxNy4wIDYxOS41IDM4Ni41IDU3OC41IDM2Mi41IDQ4MS41IDMwMy41IDQ3NS41IDMwMC41IDMwMS41IDE5NS41IDI1Ni4wIDE2OS4wIDI0MC41IDE1OS4wIDE5Ni4wIDEzMy4wIDE2Ny4wIDExNS4wIDE1MC4wIDEwNS41IDEwNS4wIDc4LjAgOTUuNSA3My4wIDUxLjUgNDYuMCA0My4wIDQxLjVaTTEyOTUuNSA5MzEuMCAxMjk2LjUgOTMwLjAgMTI5OS4wIDkzMS4wIDEzMTcuMCA5NDQuNSAxMzcxLjAgOTg5LjAgMTM3My41IDk5MS41IDEzNzQuMCA5OTMuNSAxMzczLjUgOTk0LjAgMTM2NC41IDk5My41IDEzNTAuNSA5OTYuNSAxMzQzLjUgOTk2LjUgMTMzNi41IDk5NC41IDEzMzEuMCA5OTEuNSAxMzIzLjUgOTg0LjUgMTMyMC4wIDk3OS41IDEzMTYuMCA5NzAuNSAxMzE1LjAgOTU5LjAgMTMxMy41IDk1Ni4wIDEyOTguNSA5MzYuNVoiLz48L3N2Zz4=" x="40" y="30" width="36" height="36"/>
+<text x="88" y="45" class="s" font-size="16" font-weight="700" fill="#f4f7ff">Falca<tspan fill="#1582fb">X</tspan> <tspan fill="#8b95ab" font-weight="400">· Superintelligence for business</tspan></text>
+<text x="88" y="68" class="m" font-size="12" fill="#8b95ab">falcax.com  ·  abdullah@falcax.com</text>
+<text x="960" y="58" text-anchor="end" class="m" font-size="12" fill="#8b95ab">© 2026 Abdullah Bin Omar</text>
+<rect class="sw" x="0" y="0" width="300" height="2" fill="url(#ln)"/>
+</g><rect x=".5" y=".5" width="999" height="95" rx="16" fill="none" stroke="#1a2234"/></svg>

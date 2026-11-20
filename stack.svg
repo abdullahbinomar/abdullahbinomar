@@ -1,81 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="352" viewBox="0 0 1000 352" role="img" aria-label="Stack: Python, JavaScript, PHP, FastAPI, Flask, Claude API, GitHub Actions, Twilio, Vercel and more">
-<title>Stack: Python, JavaScript, PHP, FastAPI, Flask, Claude API, GitHub Actions, Twilio, Vercel and more</title>
-<style>
-.mono{font-family:'JetBrains Mono','Cascadia Code',Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono',monospace} .sans{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
-@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
-@keyframes pulse{0%{opacity:1}50%{opacity:.25}100%{opacity:1}}
-@keyframes ring{0%{r:4;opacity:.9}100%{r:14;opacity:0}}
-@keyframes twinkle{0%,100%{opacity:.15}50%{opacity:1}}
-@keyframes rise{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
-.blink{animation:blink 1s steps(1) infinite}
-.pulse{animation:pulse 1.6s ease-in-out infinite}
-.tw{animation:twinkle 3s ease-in-out infinite}
-.bar{transform-box:fill-box;transform-origin:bottom;animation:rise 2.4s ease-in-out infinite}
-</style>
-<rect x="0.5" y="0.5" width="999" height="351" rx="16" fill="#040405" stroke="#2a1d17"/>
-<path d="M10 28 V10 H28" fill="none" stroke="#ff5a1f" stroke-width="2" opacity=".85"/>
-<path d="M990 28 V10 H972" fill="none" stroke="#ff5a1f" stroke-width="2" opacity=".85"/>
-<path d="M10 324 V342 H28" fill="none" stroke="#ff5a1f" stroke-width="2" opacity=".85"/>
-<path d="M990 324 V342 H972" fill="none" stroke="#ff5a1f" stroke-width="2" opacity=".85"/>
-<text x="48" y="44" class="mono" font-size="13" fill="#ff5a1f" letter-spacing="3">05 //</text><text x="100" y="44" class="mono" font-size="13" fill="#f5f3f0" letter-spacing="3">STACK</text><line x1="48" y1="58" x2="952" y2="58" stroke="#2a1d17"/><rect x="48" y="57" width="60" height="2" fill="#ff5a1f"><animate attributeName="x" values="48;892;48" dur="9s" repeatCount="indefinite"/></rect>
-<text x="48" y="101" class="mono" font-size="11" fill="#ff5a1f" letter-spacing="2">LANGUAGES</text>
-<rect x="210" y="84" width="71" height="26" rx="6" fill="#0b0b0d" stroke="#2a1d17"/>
-<text x="223" y="101.5" class="mono" font-size="12" fill="#f5f3f0">Python</text>
-<rect x="289" y="84" width="101" height="26" rx="6" fill="#0b0b0d" stroke="#2a1d17"/>
-<text x="302" y="101.5" class="mono" font-size="12" fill="#f5f3f0">JavaScript</text>
-<rect x="398" y="84" width="48" height="26" rx="6" fill="#0b0b0d" stroke="#2a1d17"/>
-<text x="411" y="101.5" class="mono" font-size="12" fill="#f5f3f0">PHP</text>
-<rect x="454" y="84" width="56" height="26" rx="6" fill="#0b0b0d" stroke="#2a1d17"/>
-<text x="467" y="101.5" class="mono" font-size="12" fill="#f5f3f0">HTML</text>
-<rect x="518" y="84" width="48" height="26" rx="6" fill="#0b0b0d" stroke="#2a1d17"/>
-<text x="531" y="101.5" class="mono" font-size="12" fill="#f5f3f0">CSS</text>
-<rect x="574" y="84" width="48" height="26" rx="6" fill="#0b0b0d" stroke="#2a1d17"/>
-<text x="587" y="101.5" class="mono" font-size="12" fill="#f5f3f0">SQL</text>
-<text x="48" y="141" class="mono" font-size="11" fill="#ff5a1f" letter-spacing="2">BACKEND</text>
-<rect x="210" y="124" width="78" height="26" rx="6" fill="#0b0b0d" stroke="#2a1d17"/>
-<text x="223" y="141.5" class="mono" font-size="12" fill="#f5f3f0">FastAPI</text>
-<rect x="296" y="124" width="64" height="26" rx="6" fill="#0b0b0d" stroke="#2a1d17"/>
-<text x="309" y="141.5" class="mono" font-size="12" fill="#f5f3f0">Flask</text>
-<rect x="368" y="124" width="94" height="26" rx="6" fill="#0b0b0d" stroke="#2a1d17"/>
-<text x="381" y="141.5" class="mono" font-size="12" fill="#f5f3f0">REST APIs</text>
-<rect x="470" y="124" width="71" height="26" rx="6" fill="#0b0b0d" stroke="#2a1d17"/>
-<text x="483" y="141.5" class="mono" font-size="12" fill="#f5f3f0">SQLite</text>
-<rect x="549" y="124" width="168" height="26" rx="6" fill="#0b0b0d" stroke="#2a1d17"/>
-<text x="562" y="141.5" class="mono" font-size="12" fill="#f5f3f0">Encryption (Fernet)</text>
-<text x="48" y="181" class="mono" font-size="11" fill="#ff5a1f" letter-spacing="2">AI</text>
-<rect x="210" y="164" width="101" height="26" rx="6" fill="#0b0b0d" stroke="#2a1d17"/>
-<text x="223" y="181.5" class="mono" font-size="12" fill="#f5f3f0">Claude API</text>
-<rect x="319" y="164" width="101" height="26" rx="6" fill="#0b0b0d" stroke="#2a1d17"/>
-<text x="332" y="181.5" class="mono" font-size="12" fill="#f5f3f0">LLM agents</text>
-<rect x="428" y="164" width="161" height="26" rx="6" fill="#0b0b0d" stroke="#2a1d17"/>
-<text x="441" y="181.5" class="mono" font-size="12" fill="#f5f3f0">Prompt engineering</text>
-<rect x="597" y="164" width="168" height="26" rx="6" fill="#0b0b0d" stroke="#2a1d17"/>
-<text x="610" y="181.5" class="mono" font-size="12" fill="#f5f3f0">AI video (Seedance)</text>
-<text x="48" y="221" class="mono" font-size="11" fill="#ff5a1f" letter-spacing="2">CLOUD + OPS</text>
-<rect x="210" y="204" width="131" height="26" rx="6" fill="#0b0b0d" stroke="#2a1d17"/>
-<text x="223" y="221.5" class="mono" font-size="12" fill="#f5f3f0">GitHub Actions</text>
-<rect x="349" y="204" width="78" height="26" rx="6" fill="#0b0b0d" stroke="#2a1d17"/>
-<text x="362" y="221.5" class="mono" font-size="12" fill="#f5f3f0">Railway</text>
-<rect x="435" y="204" width="71" height="26" rx="6" fill="#0b0b0d" stroke="#2a1d17"/>
-<text x="448" y="221.5" class="mono" font-size="12" fill="#f5f3f0">Vercel</text>
-<rect x="514" y="204" width="131" height="26" rx="6" fill="#0b0b0d" stroke="#2a1d17"/>
-<text x="527" y="221.5" class="mono" font-size="12" fill="#f5f3f0">Cloudflare DNS</text>
-<rect x="653" y="204" width="48" height="26" rx="6" fill="#0b0b0d" stroke="#2a1d17"/>
-<text x="666" y="221.5" class="mono" font-size="12" fill="#f5f3f0">Git</text>
-<text x="48" y="261" class="mono" font-size="11" fill="#ff5a1f" letter-spacing="2">INTEGRATIONS</text>
-<rect x="210" y="244" width="71" height="26" rx="6" fill="#0b0b0d" stroke="#2a1d17"/>
-<text x="223" y="261.5" class="mono" font-size="12" fill="#f5f3f0">Twilio</text>
-<rect x="289" y="244" width="124" height="26" rx="6" fill="#0b0b0d" stroke="#2a1d17"/>
-<text x="302" y="261.5" class="mono" font-size="12" fill="#f5f3f0">Briostack API</text>
-<rect x="421" y="244" width="86" height="26" rx="6" fill="#0b0b0d" stroke="#2a1d17"/>
-<text x="434" y="261.5" class="mono" font-size="12" fill="#f5f3f0">Textedly</text>
-<rect x="515" y="244" width="101" height="26" rx="6" fill="#0b0b0d" stroke="#2a1d17"/>
-<text x="528" y="261.5" class="mono" font-size="12" fill="#f5f3f0">Gmail SMTP</text>
-<text x="48" y="301" class="mono" font-size="11" fill="#ff5a1f" letter-spacing="2">WEB + CMS</text>
-<rect x="210" y="284" width="101" height="26" rx="6" fill="#0b0b0d" stroke="#2a1d17"/>
-<text x="223" y="301.5" class="mono" font-size="12" fill="#f5f3f0">Wix Studio</text>
-<rect x="319" y="284" width="94" height="26" rx="6" fill="#0b0b0d" stroke="#2a1d17"/>
-<text x="332" y="301.5" class="mono" font-size="12" fill="#f5f3f0">WordPress</text>
-<rect x="421" y="284" width="108" height="26" rx="6" fill="#0b0b0d" stroke="#2a1d17"/>
-<text x="434" y="301.5" class="mono" font-size="12" fill="#f5f3f0">WooCommerce</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="314" viewBox="0 0 1000 314" role="img" aria-label="Stack: Claude API, OpenAI, Groq, Python, FastAPI, PostgreSQL, JavaScript, Shopify, Wix, Railway, Cloudflare, Twilio">
+<title>Stack: Claude API, OpenAI, Groq, Python, FastAPI, PostgreSQL, JavaScript, Shopify, Wix, Railway, Cloudflare, Twilio</title>
+<style>.s{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}.m{font-family:'Cascadia Code',Consolas,'SFMono-Regular',Menlo,monospace}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}.p{animation:pulse 2s ease-in-out infinite}
+@keyframes sweep{0%{transform:translateX(-300px)}100%{transform:translateX(1300px)}}.sw{animation:sweep 7s linear infinite}</style>
+<defs><clipPath id="c"><rect width="1000" height="314" rx="16"/></clipPath>
+<radialGradient id="g" cx="85%" cy="0%" r="70%"><stop offset="0" stop-color="#1582fb" stop-opacity=".28"/><stop offset="1" stop-color="#1582fb" stop-opacity="0"/></radialGradient>
+<linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#1582fb" stop-opacity="0"/><stop offset=".5" stop-color="#5ab0ff"/><stop offset="1" stop-color="#1582fb" stop-opacity="0"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern></defs>
+<g clip-path="url(#c)"><rect width="1000" height="314" fill="#05070b"/><rect width="1000" height="314" fill="url(#grid)"/><rect width="1000" height="314" fill="url(#g)"/>
+<text x="40" y="52" class="m" font-size="12" letter-spacing="2.5" fill="#5ab0ff">03</text><text x="74" y="52" class="m" font-size="12" letter-spacing="2.5" fill="#8b95ab">STACK</text>
+<text x="40" y="103" class="m" font-size="12" letter-spacing="1.5" fill="#8b95ab">AI</text>
+<rect x="150" y="80" width="112" height="34" rx="9" fill="#0b0f17" stroke="#1a2234"/><text x="206.0" y="102" text-anchor="middle" class="s" font-size="14" font-weight="600" fill="#c3cbdd">Claude API</text>
+<rect x="272" y="80" width="79" height="34" rx="9" fill="#0b0f17" stroke="#1a2234"/><text x="311.5" y="102" text-anchor="middle" class="s" font-size="14" font-weight="600" fill="#c3cbdd">OpenAI</text>
+<rect x="361" y="80" width="62" height="34" rx="9" fill="#0b0f17" stroke="#1a2234"/><text x="392.0" y="102" text-anchor="middle" class="s" font-size="14" font-weight="600" fill="#c3cbdd">Groq</text>
+<rect x="433" y="80" width="79" height="34" rx="9" fill="#0b0f17" stroke="#1a2234"/><text x="472.5" y="102" text-anchor="middle" class="s" font-size="14" font-weight="600" fill="#c3cbdd">Gemini</text>
+<rect x="522" y="80" width="128" height="34" rx="9" fill="#0b0f17" stroke="#1a2234"/><text x="586.0" y="102" text-anchor="middle" class="s" font-size="14" font-weight="600" fill="#c3cbdd">Tool calling</text>
+<text x="40" y="155" class="m" font-size="12" letter-spacing="1.5" fill="#8b95ab">BACKEND</text>
+<rect x="150" y="132" width="79" height="34" rx="9" fill="#0b0f17" stroke="#1a2234"/><text x="189.5" y="154" text-anchor="middle" class="s" font-size="14" font-weight="600" fill="#c3cbdd">Python</text>
+<rect x="239" y="132" width="87" height="34" rx="9" fill="#0b0f17" stroke="#1a2234"/><text x="282.5" y="154" text-anchor="middle" class="s" font-size="14" font-weight="600" fill="#c3cbdd">FastAPI</text>
+<rect x="336" y="132" width="71" height="34" rx="9" fill="#0b0f17" stroke="#1a2234"/><text x="371.5" y="154" text-anchor="middle" class="s" font-size="14" font-weight="600" fill="#c3cbdd">Flask</text>
+<rect x="417" y="132" width="112" height="34" rx="9" fill="#0b0f17" stroke="#1a2234"/><text x="473.0" y="154" text-anchor="middle" class="s" font-size="14" font-weight="600" fill="#c3cbdd">PostgreSQL</text>
+<rect x="539" y="132" width="103" height="34" rx="9" fill="#0b0f17" stroke="#1a2234"/><text x="590.5" y="154" text-anchor="middle" class="s" font-size="14" font-weight="600" fill="#c3cbdd">REST APIs</text>
+<text x="40" y="207" class="m" font-size="12" letter-spacing="1.5" fill="#8b95ab">WEB</text>
+<rect x="150" y="184" width="112" height="34" rx="9" fill="#0b0f17" stroke="#1a2234"/><text x="206.0" y="206" text-anchor="middle" class="s" font-size="14" font-weight="600" fill="#c3cbdd">JavaScript</text>
+<rect x="272" y="184" width="112" height="34" rx="9" fill="#0b0f17" stroke="#1a2234"/><text x="328.0" y="206" text-anchor="middle" class="s" font-size="14" font-weight="600" fill="#c3cbdd">HTML / CSS</text>
+<rect x="394" y="184" width="112" height="34" rx="9" fill="#0b0f17" stroke="#1a2234"/><text x="450.0" y="206" text-anchor="middle" class="s" font-size="14" font-weight="600" fill="#c3cbdd">Wix Studio</text>
+<rect x="516" y="184" width="87" height="34" rx="9" fill="#0b0f17" stroke="#1a2234"/><text x="559.5" y="206" text-anchor="middle" class="s" font-size="14" font-weight="600" fill="#c3cbdd">Shopify</text>
+<rect x="613" y="184" width="103" height="34" rx="9" fill="#0b0f17" stroke="#1a2234"/><text x="664.5" y="206" text-anchor="middle" class="s" font-size="14" font-weight="600" fill="#c3cbdd">WordPress</text>
+<text x="40" y="259" class="m" font-size="12" letter-spacing="1.5" fill="#8b95ab">OPS</text>
+<rect x="150" y="236" width="87" height="34" rx="9" fill="#0b0f17" stroke="#1a2234"/><text x="193.5" y="258" text-anchor="middle" class="s" font-size="14" font-weight="600" fill="#c3cbdd">Railway</text>
+<rect x="247" y="236" width="79" height="34" rx="9" fill="#0b0f17" stroke="#1a2234"/><text x="286.5" y="258" text-anchor="middle" class="s" font-size="14" font-weight="600" fill="#c3cbdd">Vercel</text>
+<rect x="336" y="236" width="112" height="34" rx="9" fill="#0b0f17" stroke="#1a2234"/><text x="392.0" y="258" text-anchor="middle" class="s" font-size="14" font-weight="600" fill="#c3cbdd">Cloudflare</text>
+<rect x="458" y="236" width="144" height="34" rx="9" fill="#0b0f17" stroke="#1a2234"/><text x="530.0" y="258" text-anchor="middle" class="s" font-size="14" font-weight="600" fill="#c3cbdd">GitHub Actions</text>
+<rect x="612" y="236" width="79" height="34" rx="9" fill="#0b0f17" stroke="#1a2234"/><text x="651.5" y="258" text-anchor="middle" class="s" font-size="14" font-weight="600" fill="#c3cbdd">Twilio</text>
+<rect x="701" y="236" width="120" height="34" rx="9" fill="#0b0f17" stroke="#1a2234"/><text x="761.0" y="258" text-anchor="middle" class="s" font-size="14" font-weight="600" fill="#c3cbdd">Apps Script</text>
+</g><rect x=".5" y=".5" width="999" height="313" rx="16" fill="none" stroke="#1a2234"/></svg>
