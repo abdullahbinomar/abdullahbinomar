@@ -8,8 +8,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "cards")
 os.makedirs(OUT, exist_ok=True)
 
-BG, CARD, LINE, FG, FG2, MUTE = "#09090b", "#0f0f12", "#24242b", "#f4f4f5", "#c4c4cc", "#80808c"
-RED = ["#19191e", "#4b1216", "#8c1b21", "#cf262d", "#ff3d3d"]
+BG, CARD, LINE, FG, FG2, MUTE = "#05070b", "#0b0f17", "#1a2234", "#f4f7ff", "#c3cbdd", "#8b95ab"
+RED = ["#111826", "#0c3b78", "#0f63c9", "#1582fb", "#6cbcff"]  # FalcaX blue scale
 ACC = RED[4]
 
 # ---------- font: JetBrains Mono, subset and embedded so it looks the same everywhere ----------
@@ -23,11 +23,16 @@ def font_face():
         b = io.BytesIO(); f.flavor = "woff2"; f.save(b)
         css.append("@font-face{font-family:J;font-weight:%d;src:url(data:font/woff2;base64,%s) format('woff2')}"
                    % (w, base64.b64encode(b.getvalue()).decode()))
+    p = os.path.join(HERE, "fonts", "space-grotesk-latin-700-normal.woff2")
+    f = TTFont(p); o = Options(); o.flavor = "woff2"; o.layout_features = []
+    sb = Subsetter(o); sb.populate(text="".join(chr(c) for c in range(32, 127))); sb.subset(f)
+    b = io.BytesIO(); f.flavor = "woff2"; f.save(b)
+    css.append("@font-face{font-family:G;font-weight:700;src:url(data:font/woff2;base64,%s) format('woff2')}" % base64.b64encode(b.getvalue()).decode())
     return "".join(css)
 
 FONT = font_face()
 BASE_CSS = FONT + ("text{font-family:J,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}"
-                   ".b{font-weight:800}.m{fill:%s}.f2{fill:%s}.fg{fill:%s}.r{fill:%s}"
+                   ".g{font-family:G,J,sans-serif;font-weight:700;letter-spacing:-.5px}.b{font-weight:800}.m{fill:%s}.f2{fill:%s}.fg{fill:%s}.r{fill:%s}"
                    "@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}"
                    "@keyframes pop{0%%{opacity:0;transform:scale(.2)}70%%{opacity:1;transform:scale(1.15)}100%%{opacity:1;transform:scale(1)}}"
                    "@keyframes blink{50%%{opacity:0}}"
@@ -45,61 +50,72 @@ def svg(w, h, body, css=""):
 
 def head(x, y, title, cmd, extra=""):
     return (f'<rect x="{x}" y="{y-10}" width="10" height="10" rx="2" fill="{ACC}"/>'
-            f'<text x="{x+18}" y="{y}" font-size="15" class="b fg">{e(title)}</text>'
+            f'<text x="{x+18}" y="{y}" font-size="16" class="g fg">{e(title)}</text>'
             f'<text x="{x+18+len(title)*9.1+12}" y="{y}" font-size="12.5" class="m">{e(cmd)}</text>{extra}')
 
 def save(name, s):
     open(os.path.join(OUT, name), "w").write(s)
     print(name, len(s) // 1024, "KB")
 
-# ---------- hero: pixel falcon that builds itself out of squares ----------
+# ---------- hero: founder photo that resolves out of squares, with floating skill chips ----------
+def logo(name):
+    return "data:image/svg+xml;base64," + base64.b64encode(open(os.path.join(HERE, "brand", "logos", name + ".svg"), "rb").read()).decode()
+
 def hero():
-    import cairosvg
     from PIL import Image
-    png = cairosvg.svg2png(url=os.path.join(HERE, "brand", "falcon.svg"), output_width=300, output_height=303)
-    im = Image.open(io.BytesIO(png)).convert("RGBA")
-    N, size, gap, ox, oy = 34, 7, 1.6, 44, 46
-    cw, ch = im.width / N, im.height / N
-    rnd = random.Random(7)
-    cells = []
-    for gy in range(N):
-        for gx in range(N):
-            box = im.crop((int(gx * cw), int(gy * ch), int((gx + 1) * cw), int((gy + 1) * ch)))
-            a = sum(p[3] for p in box.get_flattened_data()) / (255 * box.width * box.height)
-            if a < .18:
-                if rnd.random() < .035:
-                    cells.append((gx, gy, 1, True))
-                continue
-            lvl = 4 if a > .85 and rnd.random() < .55 else 3 if a > .6 else 2
-            cells.append((gx, gy, lvl, False))
-    body = []
-    cx = cy = N / 2
-    for gx, gy, lvl, dust in cells:
-        d = math.hypot(gx - cx, gy - cy) / N
-        delay = .15 + d * 1.6 + rnd.random() * .25
-        x, y = ox + gx * (size + gap), oy + gy * (size + gap)
-        cls = "pop tw" if (lvl == 4 and rnd.random() < .18) else "pop"
-        body.append(f'<rect class="{cls}" style="animation-delay:{delay:.2f}s{"," if "tw" in cls else ""}'
-                    f'{f"{delay + 2 + rnd.random() * 3:.2f}s" if "tw" in cls else ""}" x="{x:.1f}" y="{y:.1f}" '
-                    f'width="{size}" height="{size}" rx="1.4" fill="{RED[lvl]}"/>')
-    tx = 380
+    im = Image.open(os.path.join(HERE, "brand", "founder.webp")).convert("RGB")
+    im = im.crop((40, 20, 760, 920)).resize((560, 700), Image.LANCZOS)
+    b = io.BytesIO(); im.save(b, "JPEG", quality=84, optimize=True, progressive=True)
+    photo = "data:image/jpeg;base64," + base64.b64encode(b.getvalue()).decode()
+    px, py, pw, ph = 48, 40, 280, 350
+    body = [f'<defs><clipPath id="cp"><rect x="{px}" y="{py}" width="{pw}" height="{ph}" rx="24"/></clipPath>'
+            f'<radialGradient id="gl" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#1582fb" stop-opacity=".35"/>'
+            f'<stop offset="1" stop-color="#1582fb" stop-opacity="0"/></radialGradient>'
+            f'<linearGradient id="sc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5ab0ff" stop-opacity="0"/>'
+            f'<stop offset=".5" stop-color="#5ab0ff" stop-opacity=".55"/><stop offset="1" stop-color="#5ab0ff" stop-opacity="0"/></linearGradient>'
+            f'<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#fff" stroke-opacity=".035"/></pattern></defs>',
+            f'<rect x="1" y="1" width="958" height="418" rx="14" fill="url(#grid)"/>',
+            f'<clipPath id="cc"><rect x="1" y="1" width="958" height="418" rx="14"/></clipPath><ellipse clip-path="url(#cc)" cx="{px + pw / 2}" cy="{py + ph / 2}" rx="250" ry="220" fill="url(#gl)" opacity=".8"/>',
+            f'<rect x="{px - 8}" y="{py - 8}" width="{pw + 16}" height="{ph + 16}" rx="30" stroke="#1582fb" stroke-opacity=".45"/>',
+            f'<g clip-path="url(#cp)"><image href="{photo}" x="{px}" y="{py}" width="{pw}" height="{ph}" preserveAspectRatio="xMidYMid slice"/>']
+    # squares that dissolve to reveal the photo
+    rnd = random.Random(3); n = 14
+    cw, chh = pw / 10, ph / 12.5
+    for gy in range(13):
+        for gx in range(10):
+            d = .2 + (gy / 13) * .9 + rnd.random() * .5
+            body.append(f'<rect class="dis" style="animation-delay:{d:.2f}s" x="{px + gx * cw:.1f}" y="{py + gy * chh:.1f}" '
+                        f'width="{cw + .6:.1f}" height="{chh + .6:.1f}" fill="{rnd.choice(RED[:3])}"/>')
+    body.append(f'<rect class="scan" x="{px}" y="{py - 40}" width="{pw}" height="40" fill="url(#sc)"/></g>')
+    chips = [("claude", "AI agents", px - 24, py + 34, 0), ("python", "Automation", px + pw - 74, py + 150, -2), ("shopify", "Websites &amp; stores", px - 30, py + ph - 62, -4)]
+    for lg, t, x, y, dl in chips:
+        w = 44 + len(t.replace("&amp;", "&")) * 7.7
+        body.append(f'<g class="in" style="animation-delay:{1.4 + abs(dl) * .12:.2f}s"><g class="flt" style="animation-delay:{dl}s">'
+                    f'<rect x="{x}" y="{y}" width="{w:.0f}" height="34" rx="17" fill="{CARD}" stroke="#2a3a5c"/>'
+                    f'<image href="{logo(lg)}" x="{x + 12}" y="{y + 9}" width="16" height="16"/>'
+                    f'<text x="{x + 36}" y="{y + 22}" font-size="12.5" class="b fg">{t}</text></g></g>')
+    tx = 400
     lines = [
-        (78, f'<text x="{tx}" y="78" font-size="14" class="m">$ whoami</text>'),
-        (124, f'<text x="{tx}" y="124" font-size="34" class="b fg">Abdullah Bin Omar</text>'),
-        (156, f'<text x="{tx}" y="156" font-size="16" class="b r">Founder &amp; CEO, FalcaX</text>'),
-        (196, f'<text x="{tx}" y="196" font-size="14" class="f2">I build AI agents, websites and automations</text>'),
-        (218, f'<text x="{tx}" y="218" font-size="14" class="f2">that keep US businesses running 24/7.</text>'),
-        (262, ''.join(f'<rect x="{tx + dx}" y="252" width="8" height="8" rx="1.5" fill="{c}"/>'
-                      f'<text x="{tx + dx + 14}" y="261" font-size="12.5" class="f2">{t}</text>'
-                      for dx, c, t in ((0, ACC, "Lahore, Pakistan"), (170, RED[3], "falcax.com"), (300, "#35e29b", "open to new clients")))),
-        (310, f'<text x="{tx}" y="310" font-size="14" class="m">$ <tspan class="fg">building the future of business with SI</tspan>'
-              f'<tspan class="cur r"> _</tspan></text>'),
+        f'<text x="{tx}" y="82" font-size="13.5" class="m">~/falcax <tspan class="r">$</tspan> whoami</text>',
+        f'<text x="{tx}" y="132" font-size="42" class="g fg">Abdullah Bin Omar</text>',
+        f'<rect x="{tx}" y="152" width="214" height="30" rx="15" fill="#0c2547" stroke="#1d4f91"/>'
+        f'<circle cx="{tx + 16}" cy="167" r="4" fill="#35e29b"/><text x="{tx + 28}" y="172" font-size="13" class="b" fill="#9fd0ff">Founder &amp; CEO, FalcaX</text>',
+        f'<text x="{tx}" y="222" font-size="15" class="f2">I build AI agents, websites and automations</text>'
+        f'<text x="{tx}" y="244" font-size="15" class="f2">that keep US businesses running 24/7.</text>',
+        ''.join(f'<text x="{tx + dx}" y="{288}" font-size="21" class="g fg">{v}</text>'
+                f'<text x="{tx + dx}" y="{306}" font-size="11" class="m">{l}</text>'
+                for dx, v, l in ((0, "24/7", "agents never sleep"), (160, "48h", "agent live on your site"), (330, "US", "businesses served"))),
+        f'<line x1="{tx}" y1="330" x2="{tx + 512}" y2="330" stroke="{LINE}"/>'
+        f'<text x="{tx}" y="362" font-size="13.5" class="m">$ <tspan class="fg">building superintelligence for business</tspan><tspan class="cur r"> _</tspan></text>'
+        f'<text x="{tx}" y="390" font-size="12.5" class="m">Lahore, Pakistan · working with US businesses · falcax.com</text>',
     ]
-    for i, (_, l) in enumerate(lines):
-        body.append(f'<g class="in" style="animation-delay:{.4 + i * .22:.2f}s">{l}</g>')
-    css = ("@keyframes tw{0%,100%{opacity:1}50%{opacity:.25}}"
-           ".tw{animation:pop .45s ease-out forwards,tw 2.6s ease-in-out infinite}")
-    save("hero.svg", svg(960, 360, "".join(body), css))
+    for i, l in enumerate(lines):
+        body.append(f'<g class="in" style="animation-delay:{.3 + i * .2:.2f}s">{l}</g>')
+    css = ("@keyframes dis{to{opacity:0}}.dis{animation:dis .35s ease-out forwards}"
+           "@keyframes scan{0%{transform:translateY(0);opacity:1}100%{transform:translateY(400px);opacity:0}}"
+           ".scan{animation:scan 1.8s .2s ease-in forwards}"
+           "@keyframes flt{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}.flt{animation:flt 6s ease-in-out infinite}")
+    save("hero.svg", svg(960, 420, "".join(body), css))
 
 # ---------- streak: contribution grid from real GitHub data ----------
 def streak():
@@ -206,7 +222,7 @@ PROJECTS = [
     ("pestping", "Live", "Done-for-you SMS automation for US pest control companies. Reminders, reviews, rebooking.",
      [("Python", "#3776ab"), ("Twilio", "#f22f46"), ("Railway", "#a78bfa"), ("Vercel", "#e4e4e7")]),
     ("client-sites", "Shipped", "Websites built for US coaches, law firms, bakeries and gyms. Designed, built and launched.",
-     [("Wix", "#fafafa"), ("JavaScript", "#f7df1e"), ("Design", ACC), ("SEO", "#35e29b")]),
+     [("Wix", "#fafafa"), ("JavaScript", "#f7df1e"), ("Design", "#1582fb"), ("SEO", "#35e29b")]),
 ]
 
 def wrap(t, n):
@@ -222,9 +238,9 @@ def project(i, name, badge, desc, tags):
     W, H = 470, 168
     b = [f'<rect x="24" y="26" width="14" height="16" rx="2.5" stroke="{MUTE}" stroke-width="1.6"/>'
          f'<line x1="28" y1="38" x2="38" y2="38" stroke="{MUTE}" stroke-width="1.6"/>',
-         f'<text x="48" y="40" font-size="17" class="b r">{name}</text>',
-         f'<rect x="{56 + len(name) * 10.2}" y="25" width="{len(badge) * 7.6 + 16}" height="20" rx="10" stroke="{LINE}" stroke-width="1.2"/>'
-         f'<text x="{64 + len(name) * 10.2}" y="39" font-size="11" class="m">{badge}</text>']
+         f'<text x="48" y="40" font-size="17" class="g r">{name}</text>',
+         f'<rect x="{60 + len(name) * 8.8:.0f}" y="25" width="{len(badge) * 7.6 + 16}" height="20" rx="10" stroke="{LINE}" stroke-width="1.2"/>'
+         f'<text x="{68 + len(name) * 8.8:.0f}" y="39" font-size="11" class="m">{badge}</text>']
     for j in range(3):
         b.append(f'<rect class="sq" style="animation-delay:{j * .3:.1f}s" x="{W - 64 + j * 13}" y="30" width="9" height="9" rx="1.5" fill="{RED[4 - j]}"/>')
     for j, l in enumerate(wrap(desc, 50)):
